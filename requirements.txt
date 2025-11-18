@@ -1,0 +1,15 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Environment variables
+python-dotenv==1.0.0
+
+# HTTP requests
+requests==2.31.0
+
+# Google API
+google-api-python-client==2.153.0
+google-auth==2.37.0
+google-auth-httplib2==0.2.0
